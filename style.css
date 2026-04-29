@@ -1,0 +1,23 @@
+body {
+    font-family: Arial;
+    background-color: #f4f4f4;
+}
+
+
+body.dark {
+    background-color: #121212;
+    color: white;
+}
+
+body.dark table {
+    color: white;
+}
+
+body.dark a {
+    color: lightblue;
+}
+#resultBubble {
+    font-size: 24px;
+    font-weight: bold;
+    border-radius: 20px;
+}
